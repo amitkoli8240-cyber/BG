@@ -1,0 +1,3 @@
+bg_number,beneficiary,amount,issue_date,expiry_date,remind_days
+BG001,ABC Infra,250000,2025-01-01,2025-12-31,30
+BG002,XYZ Trading,175000,2025-02-15,2025-11-20,45
